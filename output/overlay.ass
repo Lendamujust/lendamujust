@@ -12,6 +12,7 @@ Style: Sub,DejaVu Sans,60,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,1,0,0,0,10
 Style: Title,DejaVu Sans,58,&H00FFFFFF,&H000000FF,&H50153A6B,&H50153A6B,1,0,0,0,100,100,0,0,3,18,0,5,40,40,0,1
 Style: Brand,DejaVu Sans,44,&H0000E5FF,&H000000FF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,5,2,5,40,40,0,1
 Style: List,DejaVu Sans,46,&H00FFFFFF,&H000000FF,&H8C000000,&H8C000000,1,0,0,0,100,100,0,0,3,14,0,5,40,40,0,1
+Style: Bag,DejaVu Sans,20,&H0000D4FF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,5,3,7,0,0,0,1
 Style: CTA,DejaVu Sans,64,&H00000000,&H000000FF,&H0000E5FF,&H0000E5FF,1,0,0,0,100,100,0,0,3,20,0,5,40,40,0,1
 
 [Events]
@@ -26,4 +27,5 @@ Dialogue: 0,0:00:04.90,0:00:11.60,List,,0,0,0,,{\pos(540,1435)\fad(250,0)}✔ Ti
 Dialogue: 0,0:00:06.20,0:00:11.60,List,,0,0,0,,{\pos(540,1530)\fad(250,0)}✔ Kaya protein & asid amino
 Dialogue: 0,0:00:07.50,0:00:11.60,List,,0,0,0,,{\pos(540,1625)\fad(250,0)}✔ Bantu pemulihan lepas bersalin
 Dialogue: 0,0:00:08.80,0:00:11.60,List,,0,0,0,,{\pos(540,1720)\fad(250,0)}✔ Sesuai dewasa & warga emas
-Dialogue: 0,0:00:10.20,0:00:11.60,CTA,,0,0,0,,{\pos(540,280)\fad(150,0)}DAPATKAN SEKARANG!\NTekan link & order
+Dialogue: 0,0:00:10.20,0:00:11.60,CTA,,0,0,0,,{\pos(540,280)\fad(150,0)}BELI SEKARANG!\NTekan BEG KUNING
+Dialogue: 1,0:00:10.30,0:00:11.60,Bag,,0,0,0,,{\an7\pos(480,420)\fad(150,0)\t(0,300,\fscx110\fscy110)\t(300,600,\fscx100\fscy100)\t(600,900,\fscx110\fscy110)\t(900,1200,\fscx100\fscy100)\p1}m 0 40 l 120 40 l 110 150 l 10 150 m 28 40 b 28 -8 92 -8 92 40 l 80 40 b 80 6 40 6 40 40{\p0}

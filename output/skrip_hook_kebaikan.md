@@ -18,7 +18,7 @@ Hook lain (untuk video seterusnya / A-B test):
 ✔ Sesuai dewasa & warga emas
 
 ## CTA
-DAPATKAN SEKARANG! Tekan link & order
+BELI SEKARANG! Tekan BEG KUNING 🛒
 
 ## Caption cadangan (TikTok / IG / FB)
 Kulit kusam, badan cepat penat? 😩
@@ -30,6 +30,6 @@ Cuba Sarang Burung Walit 100% ASLI dari Kava Base 🪺✨
 ✅ Baik untuk pemulihan selepas bersalin
 ✅ Sesuai untuk dewasa & warga emas
 
-Stok terhad – tekan link & order sekarang! 🛒
+Stok terhad – tekan BEG KUNING & beli sekarang! 🛒
 
 #sarangburung #sarangburungwalit #birdnest #kulitglowing #kavabase #fyp #fypmalaysia
